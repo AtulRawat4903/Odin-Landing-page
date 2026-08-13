@@ -2,6 +2,10 @@
 
 A simple landing page built as part of The Odin Project Foundations curriculum.
 
+## Live Demo
+
+https://atulrawat4903.github.io/Landing-Page/
+
 ## About
 
 This project is a static landing page themed around dogs. It was created to practice HTML, CSS, Flexbox layouts, and Git workflows.
